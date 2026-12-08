@@ -98,7 +98,7 @@ Dataset: H. R. Kirk, W. Yin, B. Vidgen y P. Röttger. *SemEval-2023 Task 10: Exp
 
 ### Licencia
 
-PENDIENTE.
+Código bajo licencia [MIT](LICENSE). Los datos de EDOS no se incluyen y mantienen su propia licencia (CC0).
 
 ---
 
@@ -196,4 +196,4 @@ Dataset: H. R. Kirk, W. Yin, B. Vidgen and P. Röttger. *SemEval-2023 Task 10: E
 
 ### License
 
-PENDING.
+Code released under the [MIT License](LICENSE). The EDOS data is not included and keeps its own license (CC0).
